@@ -3,6 +3,11 @@ import subprocess
 from pathlib import Path
 from tqdm import tqdm
 
+"""
+功能：将 Java 文件解析为 CPG 文件
+"""
+
+
 # 项目路径和输出路径
 project_path = "../../data/PROMISE/apache-ant-1.6.0/src/main/org/apache/tools" 
 output_path = "../../dataset/PROMISE/apache-ant-1.6.0-joern-parse-cpgs" # bin 和 zip 都可以
